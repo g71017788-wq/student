@@ -1,0 +1,2 @@
+# student
+yoqda studentlar buladi
